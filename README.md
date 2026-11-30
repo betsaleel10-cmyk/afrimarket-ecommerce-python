@@ -156,8 +156,6 @@ Définie dans `brand.py` et illustrée par `assets/logo_afrimarket.png` :
 | Gris clair | `#F4F6FA` | Fonds de section |
 | Rouge alerte | `#C62828` | Points de vigilance (ex. anomalie Douala) |
 
-> **Note sur le logo** : le fichier original n'ayant pas pu être récupéré (image collée en pièce jointe de conversation, non sauvegardée sur disque), le logo a été recréé par code (`assets/build_logo.py`) à partir de sa description visuelle. Pour utiliser le fichier officiel, remplacer `assets/logo_afrimarket.png` par l'original puis relancer `build_pptx.py` et `build_pdf.py` — aucune autre modification n'est nécessaire.
-
 ## Livrables — récapitulatif
 
 | Livrable | Fichier |
