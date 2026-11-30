@@ -52,9 +52,7 @@ Le détail de chaque constat, avec justification chiffrée, est dans le notebook
 │   ├── logo_afrimarket_fond_blanc.png  # Logo (fond blanc)
 │   └── build_logo.py                   # Génère le logo
 │
-├── fig_*.png                           # Graphiques générés directement par le notebook (matplotlib/seaborn)
-│
-└── Python - Analyse AfriMarket.docx    # Énoncé original du projet
+└── fig_*.png                           # Graphiques générés directement par le notebook (matplotlib/seaborn)
 ```
 
 ## Le pipeline de données
@@ -162,7 +160,7 @@ Définie dans `brand.py` et illustrée par `assets/logo_afrimarket.png` :
 
 ## Livrables — récapitulatif
 
-| Demandé dans l'énoncé | Fichier |
+| Livrable | Fichier |
 |---|---|
 | Notebook propre et commenté | `analyse_afrimarket.ipynb` |
 | Résumé exécutif (5 pages max) | `Resume_Executif_AfriMarket.docx` |
