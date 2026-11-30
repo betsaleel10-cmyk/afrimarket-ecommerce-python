@@ -2,6 +2,8 @@
 
 Analyse Data Analyst complète pour AfriMarket, entreprise e-commerce panafricaine (Électronique, Mode, Beauté, Maison), sur 6 mois d'activité (juillet–décembre 2025). Le projet couvre l'audit des données, le nettoyage, le feature engineering, l'analyse business et la production de livrables prêts pour la direction (notebook, résumé exécutif, dashboard interactif, présentation PowerPoint, rapport PDF).
 
+**▶ [Voir le dashboard interactif en ligne](https://projet-analyse-commerciale.streamlit.app/)** — application Streamlit, filtres par ville, catégorie, canal marketing, statut et période.
+
 ## Résultats clés
 
 | Indicateur | Valeur |
@@ -123,6 +125,8 @@ streamlit run dashboard.py
 Le dashboard lit `df_clean.csv` et propose des filtres (ville, catégorie, canal marketing, statut, période) sur quatre onglets : Catégories, Villes, Marketing, Clients.
 
 ### Déployer sur Streamlit Community Cloud
+
+Le dashboard est déployé ici : https://projet-analyse-commerciale.streamlit.app/
 
 1. Pousser le dépôt (au minimum `dashboard.py`, `requirements.txt` et `df_clean.csv`) sur GitHub.
 2. Sur [share.streamlit.io](https://share.streamlit.io), créer une nouvelle app en pointant sur `dashboard.py`.
